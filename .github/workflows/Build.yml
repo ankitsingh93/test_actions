@@ -36,7 +36,7 @@ jobs:
       with:
         artifacts: "app.zip"
         tag: "0.0.0"
-        token: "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"
+        token: "${{ secrets.token_action }}"
 
     # Optional: Uploads the full dependency graph to GitHub to improve the quality of Dependabot alerts this repository can receive
     - name: Update dependency graph
